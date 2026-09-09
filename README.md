@@ -21,21 +21,21 @@ I use **Claude Code** daily across planning, documentation, debugging, and devel
 
 ## 🚀 Featured Work
 
-**[Pergi Ceria Tour](https://pergiceria.com/en)** — Travel booking platform for local & international tours (B2C + B2B)
+**[Pergi Ceria Tour](https://pergiceria.com/en)** (Travel booking platform for local & international tours, B2C + B2B)
 Led planning, architecture, and development as Lead Engineer & PM for a 3-person team. Shipped a full booking flow with Xendit (8+ payment channels), 90+ Lighthouse scores across the board, and Claude Code across the entire lifecycle.
 `Golang` `Next.js` `MySQL` `Xendit` `Docker`
 
-**Prism — AI Trading Assistant** (Jet Studio, Vancouver 🇨🇦)
+**Prism, AI Trading Assistant** (Jet Studio, Vancouver 🇨🇦)
 Chrome extension AI assistant for real-time trading chart analysis. Integrated Claude's API to generate real-time trend analysis from user screenshots and questions, cutting traders' analysis time roughly in half.
 `React` `TypeScript` `Firebase` `Supabase` `Express.js`
 
-**Viper — Internal Collections Platform** (Kredivo Group)
+**Viper, Internal Collections Platform** (Kredivo Group)
 Led the full-stack rebuild and a distributed multi-region rollout across Indonesia, Thailand, the Philippines, and Vietnam, with BigQuery reporting for independent regional visibility.
 `Golang` `Next.js` `BigQuery`
 
-**TokoNeo** — Voucher & game top-up engine, live with 2 clients and connected to 3 game aggregators.
+**TokoNeo**: Voucher & game top-up engine, live with 2 clients and connected to 3 game aggregators.
 
-**[fydemy/ui](https://github.com/fydemy/ui)** — Open-source Next.js UI component library, built for broad developer adoption.
+**[fydemy/ui](https://github.com/fydemy/ui)**: Open-source Next.js UI component library, built for broad developer adoption.
 
 <br/>
 
@@ -84,19 +84,6 @@ Led the full-stack rebuild and a distributed multi-region rollout across Indones
 
 <br/>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=daffabadrant9390&show_icons=true&hide=contribs&count_private=true&title_color=f97316&text_color=e5e5e5&icon_color=f97316&bg_color=0d1117&hide_border=true" alt="Daffa's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daffabadrant9390&langs_count=8&title_color=f97316&text_color=e5e5e5&icon_color=f97316&bg_color=0d1117&hide_border=true&layout=compact" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daffabadrant9390&stroke=e5e5e5&background=0d1117&ring=f97316&fire=f97316&currStreakNum=e5e5e5&currStreakLabel=f97316&sideNums=e5e5e5&sideLabels=e5e5e5&dates=e5e5e5&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<br/>
-
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -115,5 +102,5 @@ Led the full-stack rebuild and a distributed multi-region rollout across Indones
 </p>
 
 <div align="center">
-  <sub>Thanks for stopping by — always happy to talk fintech, travel tech, or AI-assisted engineering 🚀</sub>
+  <sub>Thanks for stopping by, always happy to talk fintech, travel tech, or AI-assisted engineering 🚀</sub>
 </div>
