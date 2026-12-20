@@ -37,6 +37,8 @@ I use **Claude Code** every day, and I have shipped Claude-based features into l
 
 </div>
 
+<br />
+
 <!--
 Optional "Wrapped" card like a bento summary of your year:
 1. Make it at https://git-wrapped.com and save the image as assets/wrapped-2026.png in THIS repository
