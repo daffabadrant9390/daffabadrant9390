@@ -42,9 +42,10 @@ Optional "Wrapped" card like a bento summary of your year:
 1. Make it at https://git-wrapped.com and save the image as assets/wrapped-2026.png in THIS repository
    (the profile repository, named exactly like your username: daffabadrant9390/daffabadrant9390).
 2. Remove these comment markers and keep the line below.
+-->
 
 <div align="center"><img src="./assets/wrapped-2026.png" width="520" alt="My 2026 GitHub Wrapped" /></div>
--->
+
 
 ---
 
