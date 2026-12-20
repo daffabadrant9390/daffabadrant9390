@@ -44,7 +44,7 @@ Optional "Wrapped" card like a bento summary of your year:
 2. Remove these comment markers and keep the line below.
 -->
 
-<div align="center"><img src="./assets/wrapped-2026.png" width="520" alt="My 2026 GitHub Wrapped" /></div>
+<div align="center"><img src="./assets/wrapped-2026.png" width="700" alt="My 2026 GitHub Wrapped" /></div>
 
 
 ---
